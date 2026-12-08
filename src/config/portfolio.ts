@@ -2,7 +2,7 @@ type Project = {
   name: string;
   summary: string;
   notes: string;
-  liveUrl: string;
+  liveUrl?: string;
   sourceUrl: string;
   image?: { src: string; alt: string; width: number; height: number };
 };
@@ -26,6 +26,12 @@ export const portfolio = {
         width: 1000,
         height: 860,
       },
+    },
+    {
+      name: "JARVIS Desktop Assistant",
+      summary: "A Windows voice assistant built on Akrom Rustamov’s JARVIS. An animated curtain opens when the assistant wakes and closes when it goes back to sleep.",
+      notes: "Python · PyQt6 · Wake-word detection",
+      sourceUrl: "https://github.com/albusrin-dev/JARVIS",
     },
     {
       name: "JARVIS Ultron",

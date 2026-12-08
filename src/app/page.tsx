@@ -10,7 +10,7 @@ export default function PortfolioPage() {
           <p className="eyebrow">AI agent engineering</p>
           <h1 id="intro-heading">{portfolio.headline}</h1>
           <p>{portfolio.introduction}</p>
-          <a className="button primary" href="#projects">Explore projects ↓</a>
+          {project.liveUrl && <a className="button primary" href="#projects">Explore projects ↓</a>
         </section>
         <section id="projects" aria-labelledby="projects-heading">
           <h2 id="projects-heading">Selected projects</h2>
@@ -25,7 +25,7 @@ export default function PortfolioPage() {
                   <h3>{project.name}</h3>
                   <p>{project.summary}</p>
                   <div className="actions">
-                    <a className="button primary" aria-label={`Try demo for ${project.name}`} href={project.liveUrl}>Try demo ↗</a>
+                    {project.liveUrl && <a className="button primary" aria-label={`Try demo for ${project.name}`} href={project.liveUrl}>Try demo ↗</a>}
                     <a className="button" aria-label={`View source for ${project.name}`} href={project.sourceUrl}>View source ↗</a>
                   </div>
                 </div>
