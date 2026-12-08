@@ -10,7 +10,7 @@ export default function PortfolioPage() {
           <p className="eyebrow">AI agent engineering</p>
           <h1 id="intro-heading">{portfolio.headline}</h1>
           <p>{portfolio.introduction}</p>
-          {project.liveUrl && <a className="button primary" href="#projects">Explore projects ↓</a>
+          <a className="button primary" href="#projects">Explore projects ↓</a>
         </section>
         <section id="projects" aria-labelledby="projects-heading">
           <h2 id="projects-heading">Selected projects</h2>
