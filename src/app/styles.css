@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+html { color-scheme: dark; scroll-padding: 24px; }
+body { margin: 0; background: #111817; color: #f6f7ed; font: 16px/1.6 system-ui, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: #a9e8bb; }
+a:focus-visible { outline: 3px solid #a9e8bb; outline-offset: 5px; }
+.shell { width: min(1100px, 100% - 48px); margin-inline: auto; }
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; border-bottom: 1px solid #36443f; }
+header a, footer { font-size: .94rem; }
+.wordmark { font-weight: 730; }
+.wordmark span { color: #a9e8bb; margin-right: 6px; }
+.intro { padding-block: clamp(60px, 10vw, 118px); }
+.eyebrow { color: #a9e8bb; margin: 0; font: 600 .73rem/1.6 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .09em; }
+h1, h2, h3 { line-height: 1.05; letter-spacing: -.04em; }
+h1 { max-width: 850px; font-size: clamp(3rem, 9.2vw, 7rem); margin: 12px 0 22px; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.7rem); margin: 0 0 22px; }
+h3 { font-size: clamp(1.65rem, 3vw, 2.45rem); margin: 8px 0; }
+p { color: #c0cec6; }
+.intro > p:not(.eyebrow) { max-width: 570px; margin-bottom: 24px; font-size: 1.13rem; }
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+article { background: #19231f; border: 1px solid #36463e; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+article.featured { grid-column: 1 / -1; }
+article img { display: block; width: 100%; height: auto; border-bottom: 1px solid #36463e; }
+.project-body { padding: clamp(18px, 4vw, 32px); display: flex; flex-direction: column; flex: 1; align-items: flex-start; }
+.project-body p:not(.eyebrow) { max-width: 600px; margin: 6px 0 22px; }
+.actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+.button { padding: 9px 14px; border: 1px solid #556a60; border-radius: 7px; display: inline-block; font-size: .9rem; font-weight: 650; }
+.button.primary { background: #a9e8bb; color: #111817; border-color: #a9e8bb; }
+.button.primary:hover { background: #caf4d4; }
+footer { margin-top: 55px; border-bottom: 0; border-top: 1px solid #36443f; color: #c0cec6; }
+@media (max-width: 650px) { .shell { width: calc(100% - 32px); } .projects { grid-template-columns: 1fr; } }
